@@ -1,0 +1,18 @@
+CRITICAL - 2025-08-14 05:44:27 --> Error: Call to undefined method App\Controllers\Clients::validate_lead_access()
+[Method: GET, Route: clients/company_info_tab/110]
+in APPPATH/Controllers/Clients.php on line 908.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Clients->company_info_tab()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(84): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-08-14 05:44:31 --> Error: Call to undefined method App\Controllers\Clients::validate_lead_access()
+[Method: GET, Route: clients/company_info_tab/110]
+in APPPATH/Controllers/Clients.php on line 908.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Clients->company_info_tab()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(84): CodeIgniter\Boot::bootWeb()
